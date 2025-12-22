@@ -1,0 +1,55 @@
+.header {
+  padding: 2.5rem 0 1.5rem;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.brand-pill {
+  background: var(--accent-strong);
+  color: var(--surface);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+}
+
+.header-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  margin: 0;
+  color: var(--ink);
+}
+
+.header-subtitle {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  max-width: 32rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 720px) {
+  .header-left {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

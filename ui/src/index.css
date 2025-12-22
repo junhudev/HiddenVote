@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Space Grotesk', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #1f1b16;
+  background-color: #f6f0e8;
+  --font-display: 'Fraunces', serif;
+  --bg: #f6f0e8;
+  --surface: #fffaf4;
+  --stroke: #e6ddd2;
+  --ink: #1f1b16;
+  --muted: #6a5f53;
+  --accent: #ea580c;
+  --accent-strong: #c2410c;
+  --accent-soft: #d1fae5;
+  --shadow-soft: 0 24px 50px rgba(26, 21, 15, 0.08);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #fff5e5 0%, transparent 55%),
+    radial-gradient(circle at 70% 20%, #d9f2ee 0%, transparent 45%),
+    linear-gradient(135deg, #f6f0e8 0%, #f9f5f1 100%);
+  color: var(--ink);
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.35;
+  z-index: -1;
+}
+
+body::before {
+  top: -80px;
+  right: -120px;
+  background: #fde68a;
+}
+
+body::after {
+  bottom: -120px;
+  left: -80px;
+  background: #a7f3d0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
